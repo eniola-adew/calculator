@@ -5,7 +5,7 @@ class Calculator:
     def __init__(self) -> None:
         pass
 
-    def calculate(self, operation: str, *numbers) -> Number:
+    def calculate(self, operation: str, *numbers: Number) -> Number:
         total = 0
         match operation:
             case "add":
