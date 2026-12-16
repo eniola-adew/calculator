@@ -45,10 +45,11 @@ calculator/
 
 ## Running from the Command Line
 
-1. **Clone the repository** (if you haven’t already):
-    <pre>
+1.  **Clone the repository** (if you haven’t already):
+
+<pre>
     <code>
-    git clone <repo-url>
-    cd calculator
-    </code>
-    </pre>
+     git clone <repo-url>
+     cd calculator
+     </code>
+</pre>
