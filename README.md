@@ -33,3 +33,22 @@ calculator/
 └── README.md
 </code>
 </pre>
+
+- **calculator/calculator.py**: Contains the Calculator class and core logic.
+- **calculator/**init**.py**: Entry point for running the calculator as a script.
+
+## How to Run
+
+### Prerequisites
+
+- Python 3.10 or higher
+
+## Running from the Command Line
+
+1. **Clone the repository** (if you haven’t already):
+    <pre>
+    <code>
+    git clone <repo-url>
+    cd calculator
+    </code>
+    </pre>
