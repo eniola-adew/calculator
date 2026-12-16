@@ -24,12 +24,12 @@ The goal of this project is to provide a clean, modern, and easily extensible ca
 ## Project Structure
 
 <pre>
-<code>```text
+<code>
 calculator/
 ├── src/
 │   └── calculator/
 │       ├── __init__.py
 │       └── calculator.py
 └── README.md
-```</code>
+</code>
 </pre>
